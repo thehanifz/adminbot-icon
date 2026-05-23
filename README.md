@@ -36,9 +36,14 @@ sudo apt-get install -y libreoffice-core libreoffice-writer
    pip install -r requirements.txt
    ```
 
-3. Ensure you have the Google Service Account JSON file (`token.json`) and the `.env` file set up in the `bot/` directory.
+3. Configure your secrets:
+   - Copy `.env.example` to `.env` and fill in your actual values.
+   - Copy `token.json.example` to `token.json` and fill it with your Google Service Account credentials.
+   *(Note: `token.json` and `.env` are automatically ignored by Git to prevent secrets from being pushed).*
 
 4. Run the bot using PM2 (or directly via Python):
    ```bash
    pm2 start main.py --name bot.admin
    ```
+
+
